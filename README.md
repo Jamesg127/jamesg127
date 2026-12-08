@@ -16,12 +16,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-I'm a student at EPIC Campus and currently learning java through APCSA.
+I'm a student at EPIC Campus and have learned APCSA and am currently taking Software Engineering
 
 Programming Languages:
 
-Beginner Python
+Basic Python and Java
 
-A little more java
-
-Fun Fact: I'm a patriots fan! 🏈
+Fun Fact: I'm a patriots fan! (and you wont hear the end of it) 🏈
